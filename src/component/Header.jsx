@@ -90,7 +90,7 @@ export default function Header({ theme }) {
 
           <div className="flex flex-col md:flex-row justify-center items-center mt-3">
             <a
-                href={`${process.env.PUBLIC_URL}/CV.pdf`}
+                href={`${process.env.PUBLIC_URL}/cv.pdf`}
               download
               className={`px-8 py-3 border-2 rounded-full font-semibold transition duration-300 ${
                 theme === "light"
