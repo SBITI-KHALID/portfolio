@@ -60,7 +60,7 @@ export default function Header({ theme }) {
         >
           <div className="relative rounded-full w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 overflow-hidden">
         <img
-          src={`${process.env.PUBLIC_URL}/bbb.jpg`}
+          src={`${process.env.PUBLIC_URL}/profile.jpg`}
           alt={t('profileImageAlt')}
           className="w-full h-full object-cover"
         />
