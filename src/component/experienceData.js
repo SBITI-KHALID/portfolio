@@ -7,7 +7,7 @@ const experiences = {
       company: "SUBSTANCIUM (CHU Mohammed VI) – Marrakech",
       period: "April 1 – July 31, 2026",
       description: "Installed and configured network equipment (routers, switches, access points) and managed IP addressing. Performed preventive and corrective IT maintenance, critical data backups, and user technical support.",
-      certificate: "/certificates/CHU.jpg",
+      certificate: "/certificates/CHU.jpeg",
     },
     {
       title: "Internship – Desktop Stock Management Application",
@@ -30,7 +30,7 @@ const experiences = {
       company: "SUBSTANCIUM (CHU Mohammed VI) – Marrakech",
       period: "1er avril – 31 juillet 2026",
       description: "Installation et configuration des équipements réseaux (routeurs, switchs, points d'accès) et gestion des adresses IP. Réalisation de la maintenance préventive et corrective du parc informatique, sauvegarde des données et assistance technique.",
-      certificate: "/certificates/CHU.jpg",
+      certificate: "/certificates/CHU.jpeg",
     },
     {
       title: "Stage – Application Desktop de Gestion de Stock",
@@ -53,7 +53,7 @@ const experiences = {
       company: "SUBSTANCIUM (المركز الاستشفائي الجامعي محمد السادس) – مراكش",
       period: "1 أبريل – 31 يوليو 2026",
       description: "تركيب وإعداد تجهيزات الشبكات (الموجهات، المبدلات، ونقاط الولوج) وتدبير عناوين IP، مع إنجاز الصيانة الوقائية والعلاجية للحواسيب والنسخ الاحتياطي للمعطيات الحيوية وتقديم الدعم التقني للمستخدمين.",
-      certificate: "/certificates/CHU.jpg",
+      certificate: "/certificates/CHU.jpeg",
     },
     {
       title: "تدريب – تطبيق سطح مكتب لإدارة المخزون",
