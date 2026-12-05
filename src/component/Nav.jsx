@@ -157,7 +157,7 @@ export default function Nav({theme, setTheme}) {
               </button>
 
 <a
-  href={`${process.env.PUBLIC_URL}/CV.pdf`}
+  href={`${process.env.PUBLIC_URL}/cv.pdf`}
   download
   className="px-6 py-2 bg-red-500 hover:bg-red-600 text-white rounded-full font-semibold transition"
 >
@@ -198,7 +198,7 @@ export default function Nav({theme, setTheme}) {
 
               <div className="w-full flex items-center justify-center mt-2">
                 <a
-                  href="/Khalid_CV.pdf"
+                  href={`${process.env.PUBLIC_URL}/cv.pdf`}
                   download
                   className="px-6 py-2 bg-red-500 hover:bg-red-600 text-white rounded-full font-semibold transition"
                 >
