@@ -10,6 +10,13 @@ const experiences = {
       certificate: "/certificates/CHU.jpeg",
     },
     {
+      title: "Polyvalent Employee",
+      company: "BIM Stores – Marrakech",
+      period: "October 15, 2024 – March 2025",
+      description: "Managed daily store operations, inventory tracking, cash register systems (POS), and customer service in a fast-paced retail environment.",
+      certificate: "/certificates/BIM1.jpeg",
+    },
+    {
       title: "Internship – Desktop Stock Management Application",
       company: "Faculty of Legal, Economic, and Social Sciences – Marrakech",
       period: "April 2 – April 26, 2024",
@@ -33,6 +40,13 @@ const experiences = {
       certificate: "/certificates/CHU.jpeg",
     },
     {
+      title: "Employé Polyvalent",
+      company: "BIM Stores – Marrakech",
+      period: "15 octobre 2024 – mars 2025",
+      description: "Gestion quotidienne des opérations en magasin, suivi des stocks, utilisation des systèmes de caisse (POS) et accueil client dans un environnement dynamique.",
+      certificate: "/certificates/BIM1.jpeg",
+    },
+    {
       title: "Stage – Application Desktop de Gestion de Stock",
       company: "Faculté des Sciences Juridiques, Économiques et Sociales – Marrakech",
       period: "2 avril – 26 avril 2024",
@@ -54,6 +68,13 @@ const experiences = {
       period: "1 أبريل – 31 يوليو 2026",
       description: "تركيب وإعداد تجهيزات الشبكات (الموجهات، المبدلات، ونقاط الولوج) وتدبير عناوين IP، مع إنجاز الصيانة الوقائية والعلاجية للحواسيب والنسخ الاحتياطي للمعطيات الحيوية وتقديم الدعم التقني للمستخدمين.",
       certificate: "/certificates/CHU.jpeg",
+    },
+    {
+      title: "مستخدم متعدد المهام",
+      company: "متاجر بيم (BIM) – مراكش",
+      period: "15 أكتوبر 2024 – مارس 2025",
+      description: "تدبير العمليات اليومية بالمتجر، تتبع المخزون، العمل على أنظمة الصندوق الإلكتروني (POS)، واستقبال الزبائن في بيئة عمل سريعة ومنظمة.",
+      certificate: "/certificates/BIM1.jpeg",
     },
     {
       title: "تدريب – تطبيق سطح مكتب لإدارة المخزون",
