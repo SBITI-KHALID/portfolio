@@ -21,7 +21,7 @@ export default function About({ theme }) {
           transition={{ duration: 0.6 }}
         >
           <img
-            src={`${process.env.PUBLIC_URL}/profile.jpg`}
+            src={`${process.env.PUBLIC_URL}/profile2.jpg`}
             alt={t('aboutImageAlt')}
             className="w-full h-full object-cover"
           />
